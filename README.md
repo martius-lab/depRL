@@ -87,7 +87,7 @@ or render the pretrained baselines with:
 
 `python experiments/myosuite_training_files/render_baselines.py`
 
-You have to find your own reward function, of course. These files also require the installation of `myosuite==2.1.5`.
+Define your own reward function when training. The baseline renderer uses Gymnasium with `myosuite==2.5.0`, the version used in the project's test workflow.
 
 We will release a tutorial on how to implement all cost terms from our natural walking [preprint](https://sites.google.com/view/naturalwalkingrl) in the near future.
 
